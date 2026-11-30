@@ -1,8 +1,8 @@
 
 import { useState,useEffect } from 'react';
-import Dashboard from './components/Dashboard';
-import ExpenseForm from './components/ExpenseForm';
-import ExpenseList from './components/ExpenseList';
+import Dashboard from './Dashboard';
+import ExpenseForm from './ExpenseForm';
+import ExpenseList from './ExpenseList';
 import './App.css';
 import api from './api'
 
